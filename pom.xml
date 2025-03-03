@@ -7,6 +7,7 @@
 	<artifactId>wallet-api</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>jar</packaging>
+	<!-- editing file -->
 
 	<name>wallet-api</name>
 	<description>Demo project for Spring Boot</description>
@@ -17,6 +18,7 @@
 		<version>2.0.3.RELEASE</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
+	<!-- Cooment Test -->
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
