@@ -1,0 +1,5 @@
+Logging Configuration:
+ - Log all API requests and responses
+ - Log level: INFO
+ - Error logs stored in /logs/error.log
+ - Format: [timestamp] [level] [message]
