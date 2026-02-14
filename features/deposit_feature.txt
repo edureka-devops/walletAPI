@@ -1,0 +1,4 @@
+Feature: Deposit
+Description:
+ - User can deposit money into wallet
+ - Update balance and record transaction

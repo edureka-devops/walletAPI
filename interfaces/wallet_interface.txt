@@ -1,0 +1,5 @@
+Interface: WalletService
+Methods:
+ - addMoney(amount)
+ - withdrawMoney(amount)
+ - checkBalance()
